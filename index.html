@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090b0f">
+  <meta name="description" content="VOLTRIX PLAY — تحديات وألعاب سريعة داخل Telegram.">
+  <title>VOLTRIX PLAY</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="VOLTRIX PLAY home"><span class="brand-mark">V</span><span>VOLTRIX <b>PLAY</b></span></a>
+      <div class="top-actions">
+        <button id="langBtn" class="icon-btn" aria-label="Change language">EN</button>
+        <div class="avatar" id="avatar">V</div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="eyebrow">ساحة التحديات اليومية</p>
+          <h1 data-i18n="headline">العب بذكاء.<br><em>ارفع مستواك.</em></h1>
+          <p class="sub" data-i18n="sub">تحديات قصيرة، نقاط VLT، وإنجازات جديدة كل يوم.</p>
+          <a class="primary-btn" href="#games" data-i18n="explore">اكتشف الألعاب <span>↙</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+          <div class="core"><span>V</span><small>PLAY</small></div>
+          <div class="ring"></div>
+          <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat"><span data-i18n="balance">رصيدك</span><strong><b id="vlt">0</b> <small>VLT</small></strong></div>
+        <div class="stat"><span data-i18n="experience">الخبرة</span><strong><b id="xp">0</b> <small>XP</small></strong></div>
+        <div class="stat"><span data-i18n="level">المستوى</span><strong><b id="level">1</b></strong></div>
+      </section>
+
+      <section class="section-head" id="games">
+        <div><p class="eyebrow" data-i18n="choose">اختر تحديك</p><h2 data-i18n="games">الألعاب</h2></div>
+        <span class="live-dot" data-i18n="ready">جاهزة للعب</span>
+      </section>
+
+      <section class="game-grid">
+        <article class="game-card featured">
+          <div class="game-icon reaction-icon">⚡</div><span class="game-tag">01 / SPEED</span>
+          <h3>VOLTRIX REACTION</h3><p data-i18n="reactionDesc">اختبر سرعة استجابتك خلال 30 ثانية.</p>
+          <button class="play-btn" data-game="reaction" data-i18n="play">العب الآن <span>↗</span></button>
+        </article>
+        <article class="game-card">
+          <div class="game-icon memory-icon">▦</div><span class="game-tag">02 / MEMORY</span>
+          <h3>MEMORY GRID</h3><p data-i18n="memoryDesc">تذكّر ترتيب المربعات وأكمل النمط.</p>
+          <button class="play-btn" data-game="memory" data-i18n="play">العب الآن <span>↗</span></button>
+        </article>
+        <article class="game-card">
+          <div class="game-icon number-icon">#</div><span class="game-tag">03 / LOGIC</span>
+          <h3>NUMBER RUSH</h3><p data-i18n="numberDesc">رتّب الأرقام بأسرع وقت.</p>
+          <button class="play-btn" data-game="number" data-i18n="play">العب الآن <span>↗</span></button>
+        </article>
+        <article class="game-card">
+          <div class="game-icon daily-icon">✦</div><span class="game-tag">04 / DAILY</span>
+          <h3>DAILY CHALLENGE</h3><p data-i18n="dailyDesc">تحدٍّ متجدد كل يوم.</p>
+          <button class="play-btn" data-game="daily" data-i18n="play">العب الآن <span>↗</span></button>
+        </article>
+      </section>
+
+      <section class="notice">
+        <div class="notice-symbol">i</div><div><strong data-i18n="noticeTitle">النقاط داخل المنصة</strong><p data-i18n="noticeText">VLT وXP نقاط داخلية للتقدم والإنجازات، وليست عملة نقدية أو وعدًا بالسحب.</p></div>
+      </section>
+    </main>
+    <footer><span>© 2026 VOLTRIX PLAY</span><span data-i18n="footer">العب بمسؤولية • استمتع بالتحدي</span></footer>
+  </div>
+
+  <div class="modal-backdrop" id="modal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-btn" id="closeModal" aria-label="Close">×</button>
+      <p class="eyebrow" id="modalType">VOLTRIX PLAY</p>
+      <h2 id="modalTitle">Game</h2>
+      <p id="modalDesc" class="modal-desc"></p>
+      <div id="gameArea" class="game-area"></div>
+      <p id="gameStatus" class="game-status" aria-live="polite"></p>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

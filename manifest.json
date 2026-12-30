@@ -1,0 +1,9 @@
+{
+  "name": "VOLTRIX PLAY",
+  "short_name": "VOLTRIX",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b0f",
+  "theme_color": "#090b0f",
+  "icons": []
+}
